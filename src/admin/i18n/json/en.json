@@ -231,6 +231,18 @@
         "analytics_insights": {
           "title": "Store Analytics & Insights",
           "subtitle": "PostgreSQL-aggregated business KPIs, revenue trends, SKU/size rankings, abandoned carts, and traffic funnels."
+        },
+        "payment_checkout": {
+          "title": "Payments & Checkout",
+          "subtitle": "PayPal native checkout gateway, session integrity, and cryptographic tamper-proof validation."
+        },
+        "media_storage": {
+          "title": "Media & Storage Optimization",
+          "subtitle": "Cloudflare R2 storage integration, EXIF orientation correction, and Sharp WebP automatic transcoding."
+        },
+        "automations_marketing": {
+          "title": "Automations & Marketing",
+          "subtitle": "Automated abandoned cart email recovery, anonymous stale cart janitor, and edge caching policies."
         }
       },
       "features": {
@@ -293,6 +305,30 @@
         "storeAnalytics": {
           "label": "Store analytics dashboard",
           "description": "Real-time store KPIs, GMV trends, SKU/filter-size rankings, refund rates, abandoned carts, reviews/wishlist insights, and CSV export."
+        },
+        "paypal": {
+          "label": "PayPal payment gateway",
+          "description": "Native PayPal checkout, payment sessions, and complete-cart order validation."
+        },
+        "paypalSignatureVerification": {
+          "label": "PayPal signature verification",
+          "description": "Enforce cryptographic HMAC signature verification on PayPal checkout payloads."
+        },
+        "webpAutoConvert": {
+          "label": "Cloudflare R2 WebP auto-conversion",
+          "description": "Automatic image EXIF orientation correction and WebP transcoding up to 2400×2400 inside."
+        },
+        "abandonedCartRecovery": {
+          "label": "Abandoned cart email recovery",
+          "description": "Automated 15-minute cron job sending recovery emails via Resend with RFC-8058 unsubscribe headers."
+        },
+        "staleCartCleanup": {
+          "label": "Stale cart cleanup janitor",
+          "description": "Weekly scheduled job soft-deleting anonymous abandoned carts older than 60 days."
+        },
+        "edgeCaching": {
+          "label": "Edge caching & Cache-Control headers",
+          "description": "Multi-tiered Cache-Control header injection on store read APIs for Cloudflare edge caching."
         }
       }
     },

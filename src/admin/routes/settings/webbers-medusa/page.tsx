@@ -18,6 +18,9 @@ const CATEGORIES: FeatureCategory[] = [
   "customer_order",
   "promotions_pricing",
   "analytics_insights",
+  "payments_checkout",
+  "media_storage",
+  "automations_marketing",
 ]
 
 const StoreExtensionsSettingsPage = () => {

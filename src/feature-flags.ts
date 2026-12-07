@@ -2,7 +2,7 @@
 // Pure constants only (no imports) so it can be shared by both the server build
 // and the admin (vite) build.
 
-export type FeatureCategory = 'reviews_wishlist' | 'customer_order' | 'promotions_pricing' | 'analytics_insights';
+export type FeatureCategory = 'reviews_wishlist' | 'customer_order' | 'promotions_pricing' | 'analytics_insights' | 'payments_checkout' | 'media_storage' | 'automations_marketing';
 
 export type WebbersFeatureKey =
   | 'reviews'
@@ -19,7 +19,13 @@ export type WebbersFeatureKey =
   | 'alwaysFreePromotion'
   | 'disallowPriceListDiscounts'
   | 'uniqueCouponCodes'
-  | 'storeAnalytics';
+  | 'storeAnalytics'
+  | 'paypal'
+  | 'paypalSignatureVerification'
+  | 'webpAutoConvert'
+  | 'abandonedCartRecovery'
+  | 'staleCartCleanup'
+  | 'edgeCaching';
 
 export type WebbersFeatureDefinition = {
   key: WebbersFeatureKey;
@@ -137,6 +143,51 @@ export const WEBBERS_FEATURES: WebbersFeatureDefinition[] = [
     category: 'analytics_insights',
     label: 'Store analytics dashboard',
     description: 'Real-time store KPIs, GMV trends, SKU/filter-size rankings, refund rates, abandoned carts, reviews/wishlist insights, and CSV export.',
+    defaultEnabled: true,
+  },
+  // --- Payments & Checkout ---
+  {
+    key: 'paypal',
+    category: 'payments_checkout',
+    label: 'PayPal payment gateway',
+    description: 'Native PayPal checkout, payment sessions, and complete-cart order validation.',
+    defaultEnabled: true,
+  },
+  {
+    key: 'paypalSignatureVerification',
+    category: 'payments_checkout',
+    label: 'PayPal signature verification',
+    description: 'Enforce cryptographic HMAC signature verification on PayPal checkout payloads.',
+    defaultEnabled: true,
+  },
+  // --- Media & Storage ---
+  {
+    key: 'webpAutoConvert',
+    category: 'media_storage',
+    label: 'Cloudflare R2 WebP auto-conversion',
+    description: 'Automatic image EXIF orientation correction and WebP transcoding up to 2400×2400 inside.',
+    defaultEnabled: true,
+  },
+  // --- Automations & Marketing ---
+  {
+    key: 'abandonedCartRecovery',
+    category: 'automations_marketing',
+    label: 'Abandoned cart email recovery',
+    description: 'Automated 15-minute cron job sending recovery emails via Resend with RFC-8058 unsubscribe headers.',
+    defaultEnabled: true,
+  },
+  {
+    key: 'staleCartCleanup',
+    category: 'automations_marketing',
+    label: 'Stale cart cleanup janitor',
+    description: 'Weekly scheduled job soft-deleting anonymous abandoned carts older than 60 days.',
+    defaultEnabled: true,
+  },
+  {
+    key: 'edgeCaching',
+    category: 'automations_marketing',
+    label: 'Edge caching & Cache-Control headers',
+    description: 'Multi-tiered Cache-Control header injection on store read APIs for Cloudflare edge caching.',
     defaultEnabled: true,
   },
 ];

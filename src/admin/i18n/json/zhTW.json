@@ -227,6 +227,18 @@
         "analytics_insights": {
           "title": "經營看板與數據分析",
           "subtitle": "基於 PostgreSQL 即時彙總的 GMV 趨勢、熱銷 SKU/口徑排行、退款率、棄單分析與轉換漏斗。"
+        },
+        "payment_checkout": {
+          "title": "支付與結帳系統",
+          "subtitle": "PayPal 原生結帳通道、多支付會話狀態校驗及防篡改簽名驗證。"
+        },
+        "media_storage": {
+          "title": "媒體與儲存最佳化",
+          "subtitle": "Cloudflare R2 儲存貯體整合、EXIF 方向糾偏與 Sharp 自動 WebP 壓縮轉碼。"
+        },
+        "automations_marketing": {
+          "title": "自動化與行銷任務",
+          "subtitle": "未結購物車自動召回電子郵件行銷、匿名過期購物車定時清理及全站邊緣快取。"
         }
       },
       "features": {
@@ -289,6 +301,30 @@
         "storeAnalytics": {
           "label": "商店經營看板",
           "description": "即時統計淨銷售額、客單價、退款/取消率、熱銷商品與口徑規格排行、低庫存預警、棄單及評價願望清單洞察，支援匯出 CSV。"
+        },
+        "paypal": {
+          "label": "PayPal 原生支付閘道",
+          "description": "啟用 PayPal 原生支付與結算介面，支援前台 SDK 互動及訂單完成時支付會話校驗。"
+        },
+        "paypalSignatureVerification": {
+          "label": "PayPal 簽名防篡改校驗",
+          "description": "在完成訂單時執行嚴格的 HMAC 簽名校驗，防止前端篡改支付金額與購物車狀態。"
+        },
+        "webpAutoConvert": {
+          "label": "圖片自動 WebP 轉碼與壓縮",
+          "description": "上傳 JPG/PNG 圖片到 Cloudflare R2 時，自動糾偏 EXIF、限制最大尺寸（2400px）並轉碼為 WebP。"
+        },
+        "abandonedCartRecovery": {
+          "label": "未結購物車自動召回行銷",
+          "description": "每 15 分鐘自動掃描有商品且未付款的購物車，透過 Resend 發送帶 RFC-8058 退訂頭部的專屬召回郵件。"
+        },
+        "staleCartCleanup": {
+          "label": "逾期匿名購物車自動清理",
+          "description": "每週日自動軟刪除超過 60 天未結單的匿名空購物車，保持資料庫精簡高效。"
+        },
+        "edgeCaching": {
+          "label": "全站分級邊緣快取 (Edge Caching)",
+          "description": "對公開唯讀 API 注入標準 Cache-Control 回應頭，配合 Cloudflare 邊緣實現極速命中與 SWR 非同步重新整理。"
         }
       }
     },
