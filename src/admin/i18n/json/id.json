@@ -231,6 +231,18 @@
         "analytics_insights": {
           "title": "Analitik & Wawasan Toko",
           "subtitle": "KPI bisnis teragregasi PostgreSQL, tren GMV, peringkat SKU/ukuran, keranjang terbengkalai, dan funnel trafik."
+        },
+        "payment_checkout": {
+          "title": "Pembayaran & Checkout",
+          "subtitle": "Gateway checkout asli PayPal, integritas sesi, dan validasi anti-rusak kriptografis."
+        },
+        "media_storage": {
+          "title": "Media & Penyimpanan",
+          "subtitle": "Integrasi penyimpanan Cloudflare R2, koreksi orientasi EXIF, dan transcoding WebP otomatis."
+        },
+        "automations_marketing": {
+          "title": "Otomasi & Pemasaran",
+          "subtitle": "Pemulihan keranjang terbengkalai otomatis, pembersihan keranjang usang, dan caching edge."
         }
       },
       "features": {
@@ -293,6 +305,30 @@
         "storeAnalytics": {
           "label": "Dasbor analitik toko",
           "description": "KPI penjualan bersih real-time, tren pendapatan, peringkat SKU & ukuran filter, tingkat refund, keranjang terbengkalai, ulasan/wishlist, dan ekspor CSV."
+        },
+        "paypal": {
+          "label": "Gateway pembayaran PayPal",
+          "description": "Checkout asli PayPal, sesi pembayaran, dan validasi penyelesaian pesanan."
+        },
+        "paypalSignatureVerification": {
+          "label": "Verifikasi tanda tangan PayPal",
+          "description": "Terapkan verifikasi tanda tangan HMAC kriptografis pada muatan checkout PayPal."
+        },
+        "webpAutoConvert": {
+          "label": "Konversi otomatis WebP Cloudflare R2",
+          "description": "Koreksi orientasi EXIF gambar otomatis dan transcoding WebP hingga 2400x2400."
+        },
+        "abandonedCartRecovery": {
+          "label": "Pemulihan email keranjang terbengkalai",
+          "description": "Pekerjaan cron 15 menit otomatis mengirim email pemulihan melalui Resend."
+        },
+        "staleCartCleanup": {
+          "label": "Pembersihan keranjang usang anonim",
+          "description": "Pekerjaan terjadwal mingguan menghapus keranjang anonim yang lebih lama dari 60 hari."
+        },
+        "edgeCaching": {
+          "label": "Caching edge & header Cache-Control",
+          "description": "Injeksi header Cache-Control multi-tingkat pada API toko untuk Cloudflare edge."
         }
       }
     },

@@ -1,7 +1,7 @@
 {
   "name": "@webbers/webbers-medusa",
   "displayName": "Webbers QoL + Verified Reviews & Wishlist Plugin",
-  "version": "1.7.0-xft.10",
+  "version": "1.7.0-xft.11",
   "description": "Unified Medusa v2 plugin combining Webbers QoL admin tools, verified-purchase reviews with translations & Kiyoh sync, review requests, and customer/guest wishlists",
   "author": "Webbers B.V. <development@webbers.com> & Haus Kayu <dev@hauskayu.com>",
   "license": "MIT",
@@ -50,15 +50,6 @@
     "guest-wishlist",
     "json-ld"
   ],
-  "scripts": {
-    "build": "medusa plugin:build",
-    "dev": "medusa plugin:develop",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p src/admin/tsconfig.json",
-    "test:peers": "node --test test/peer-dependencies.test.mjs",
-    "test:unit": "jest",
-    "test": "node --test test/peer-dependencies.test.mjs && jest",
-    "prepublishOnly": "medusa plugin:build"
-  },
   "dependencies": {
     "@hookform/resolvers": "3.4.2",
     "@tanstack/react-table": "9.3.1",
@@ -117,5 +108,13 @@
   },
   "engines": {
     "node": ">=22.22.0"
+  },
+  "scripts": {
+    "build": "medusa plugin:build",
+    "dev": "medusa plugin:develop",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/admin/tsconfig.json",
+    "test:peers": "node --test test/peer-dependencies.test.mjs",
+    "test:unit": "jest",
+    "test": "node --test test/peer-dependencies.test.mjs && jest"
   }
 }
